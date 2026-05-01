@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Navegador</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <button id="back" title="Atrás">←</button>
+      <button id="forward" title="Adelante">→</button>
+      <button id="reload" title="Recargar">⟳</button>
+      <input id="address" type="text" placeholder="Escribe URL o búsqueda" />
+      <button id="go" title="Ir">Ir</button>
+    </header>
+
+    <main class="content">
+      <webview
+        id="view"
+        src="https://duckduckgo.com"
+        allowpopups="false"
+      ></webview>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
